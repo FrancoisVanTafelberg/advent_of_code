@@ -1,6 +1,6 @@
 package main
 
-// Advent of Code 2026 - day 1, part a.
+// Advent of Code 2026 - Template.
 //
 //   run.cmd [input]       optimised build, then run   (default input: input.txt)
 //   run_dev.cmd [input]   unoptimised + debug + profiler, then run
